@@ -2826,6 +2826,8 @@
 </style>
 </head>
 <body>
+<div style="background:#7a4a2b;color:#fff;text-align:center;padding:10px 16px;font-size:.92rem;line-height:1.6;">シャーロット（くじゅう花公園内）は12月〜3月末まで冬季休業です。金鱗茶屋（湯布院）は10:00〜16:00・不定休で営業しています。</div>
+
 
 <!-- NAVIGATION -->
 <nav id="main-nav">
@@ -3984,7 +3986,7 @@
 <section class="company-section" id="company">
 
   <!-- 編集モードトグル -->
-  <div class="co-edit-bar" id="coEditBar">
+  <div class="co-edit-bar" id="coEditBar" style="display:none;">
     <button class="co-edit-toggle" id="coEditToggle" onclick="toggleCompanyEditMode()">
       <span class="co-edit-icon">✏️</span>
       <span class="co-edit-label">この会社情報を編集する</span>
@@ -4064,13 +4066,13 @@
           <div class="timeline-year co-editable" data-edit-key="co-y10">主催</div>
           <div class="timeline-text editable-text" contenteditable="true" spellcheck="false" data-edit-key="co-t10">光ファンタジアくじゅう、光ファンタジア長湯主催。</div>
         </div>
-        <div class="timeline-item">
-          <div class="timeline-year co-editable" data-edit-key="co-y11">2011年</div>
-          <div class="timeline-text editable-text" contenteditable="true" spellcheck="false" data-edit-key="co-t11">長湯癒しの里　代表に就任（長湯湖観光事業開発）。</div>
-        </div>
         <div class="timeline-item timeline-item--highlight">
           <div class="timeline-year co-editable" data-edit-key="co-y12">2007年</div>
           <div class="timeline-text editable-text" contenteditable="true" spellcheck="false" data-edit-key="co-t12">くじゅう花公園に【ジェラテリア　シャーロット】開業。<strong>Sweets Farm 事業の開始。</strong></div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year co-editable" data-edit-key="co-y11">2011年</div>
+          <div class="timeline-text editable-text" contenteditable="true" spellcheck="false" data-edit-key="co-t11">長湯癒しの里　代表に就任（長湯湖観光事業開発）。</div>
         </div>
       </div>
     </div>
@@ -5145,6 +5147,9 @@ window.addEventListener('scroll',f,{passive:true});f();})();
   if(/[?&]edit=1/.test(location.search)) return;
   document.querySelectorAll('.drink-price').forEach(function(p){ if(/---/.test(p.textContent)) p.style.display='none'; });
 })();
+</script>
+<script>
+(function(){var p=new URLSearchParams(location.search);if(p.get('edit')==='1'){var b=document.getElementById('coEditBar');if(b)b.style.display='';}else{document.querySelectorAll('[contenteditable="true"]').forEach(function(e){e.setAttribute('contenteditable','false');});}})();
 </script>
 </body>
 </html>
