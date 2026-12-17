@@ -5097,7 +5097,9 @@ window.addEventListener('scroll',f,{passive:true});f();})();
 /* お知らせ：news.json を読み込んで表示します（読み込めない時は、下のデータを表示）。
    更新方法 → GitHub の news.json を開き、鉛筆のマークで編集し、先頭に1件、足します。 */
 (function(){
-  var FALLBACK=[{"date": "2026-11-19", "cat": "お知らせ", "title": "ホームページをリニューアルしました", "body": "SWEETS FARM シャーロットと、金鱗茶屋の最新情報を、お届けしていきます。お問い合わせは、ページ下部の、お問い合わせフォームから、お願いいたします。"}, {"date": "2026-11-19", "cat": "SWEETS FARM", "title": "くじゅう花公園内シャーロットは、12月から3月末まで冬季休業です", "body": "くじゅう花公園内の SWEETS FARM シャーロットは、12月から3月末まで、冬季休業となります。通販は、冬季も、ご利用いただけます。"}, {"date": "2026-11-17", "cat": "お知らせ", "title": "お問い合わせフォームを設置しました", "body": "ご質問・ご相談は、フォームから、お送りください。確認のメールが、自動で、届きます。"}];
+  var FALLBACK=[{"date": "2026-12-17", "cat": "お知らせ", "title": "年末のご挨拶", "body": "年の瀬は慌ただしくなりますので、少し早いご挨拶をさせていただきます。
+今年も大変お世話になりました。シャーロット、金鱗茶屋、そしてオンラインショップをご利用いただいた皆さまに、心より感謝申し上げます。
+来年も是非よろしくお願いいたします。どうぞ良いお年をお迎えください。"}, {"date": "2026-11-19", "cat": "お知らせ", "title": "ホームページをリニューアルしました", "body": "SWEETS FARM シャーロットと、金鱗茶屋の最新情報を、お届けしていきます。お問い合わせは、ページ下部の、お問い合わせフォームから、お願いいたします。"}, {"date": "2026-11-19", "cat": "SWEETS FARM", "title": "くじゅう花公園内シャーロットは、12月から3月末まで冬季休業です", "body": "くじゅう花公園内の SWEETS FARM シャーロットは、12月から3月末まで、冬季休業となります。通販は、冬季も、ご利用いただけます。"}, {"date": "2026-11-17", "cat": "お知らせ", "title": "お問い合わせフォームを設置しました", "body": "ご質問・ご相談は、フォームから、お送りください。確認のメールが、自動で、届きます。"}];
   var CATS={'お知らせ':'all','SWEETS FARM':'farm','金鱗茶屋':'matcha','通販':'shop','新商品':'item','営業日':'all'};
   var list=document.getElementById('news-list'), more=document.getElementById('news-more'), box=document.getElementById('news-filters'),
       catsEl=document.getElementById('news-cats'), yearsEl=document.getElementById('news-years');
