@@ -2824,9 +2824,23 @@
   .img-drop-zone[data-key="flavor-earlgrey"].has-image { background-size: 54% auto !important; background-position: 50% 61% !important; background-repeat: no-repeat !important; }
   .img-drop-zone[data-key="store-matcha"].has-image { background-size: contain !important; background-position: center top !important; background-repeat: no-repeat !important; min-height: 300px; }
 </style>
+
+<style>
+/* 2026-12-17 修正: 固定ヘッダーに冬期バナーが隠れないようにする */
+.winter-banner{background:#7a4a2b;color:#fff;text-align:center;padding:10px 16px;font-size:.92rem;line-height:1.6;margin-top:68px;position:relative;z-index:1}
+.winter-banner span{display:inline}
+@media (max-width:700px){
+  .winter-banner{margin-top:60px;font-size:.88rem;padding:10px 14px}
+  .winter-banner span{display:block}
+}
+/* 店舗画像直下の案内ページバナー */
+.store-guide-banner{display:flex;align-items:center;justify-content:center;gap:.5rem;margin:0;padding:14px 16px;background:linear-gradient(135deg,#ff7a5c,#ffb085);color:#fff!important;font-weight:700;font-size:1rem;text-decoration:none;text-align:center;line-height:1.5}
+.store-guide-banner:hover{filter:brightness(1.05)}
+.store-guide-banner.kinrin{background:linear-gradient(135deg,#4e7a3c,#7dae6a)}
+</style>
 </head>
 <body>
-<div style="background:#7a4a2b;color:#fff;text-align:center;padding:10px 16px;font-size:.92rem;line-height:1.6;">シャーロット（くじゅう花公園内）は12月〜3月末まで冬季休業です。金鱗茶屋（湯布院）は10:00〜16:00・不定休で営業しています。</div>
+<div class="winter-banner"><span>シャーロット（くじゅう花公園内）は12月〜3月末まで冬季休業です。</span><span>金鱗茶屋（湯布院）は10:00〜16:00・不定休で営業しています。</span></div>
 
 
 <!-- NAVIGATION -->
@@ -3001,6 +3015,7 @@
         <h2 class="store-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="store-name-1" data-multiline="true">Sweets Farm<br>シャーロット</h2>
         <p class="store-name-sub editable-text" contenteditable="true" spellcheck="false" data-edit-key="store-name-sub-1">くじゅう花公園内 ジェラテリア＆カフェ</p>
       </div>
+      <a class="store-guide-banner" href="charlotte.html">🌸 くじゅう高原シャーロット案内ページ（メニュー・店舗情報）→</a>
       <div class="store-body">
         <p class="store-desc editable-text" contenteditable="true" spellcheck="false" data-edit-key="store-desc-1" data-multiline="true">
           阿蘇くじゅう国立公園・標高850mの花公園の中に位置するジェラート工房。くじゅう高原産の搾りたて生乳100%を使い、毎日丁寧に手作りしています。添加物・着色料一切不使用。花々に囲まれながら、心のこもった味をご堪能ください。
@@ -3024,7 +3039,7 @@
           <strong>🪑 席数：</strong>店内 5卓26席／テラス 18卓50席（ペット同伴はテラス席で可）<br>
           <strong>💴 お支払い：</strong>現金のみ<br>
           <strong>✉ お問い合わせ：</strong><a href="mailto:sweetsfarm910@gmail.com">sweetsfarm910@gmail.com</a>（お電話は承っておりません）<br>
-          <strong>📄 詳しく：</strong><a href="charlotte.html">久住店のご案内ページ →</a><br>
+          <strong>📄 詳しく：</strong><a href="charlotte.html">くじゅう高原シャーロット案内ページ →</a><br>
           <strong>🍽 メニュー：</strong>ジェラート／パスタ／チキンライス／カフェ
         </div>
         <div class="store-links">
@@ -3055,6 +3070,7 @@
         <h2 class="store-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="store-name-2" data-multiline="true">金鱗茶屋 Sweets farm cafe</h2>
         <p class="store-name-sub editable-text" contenteditable="true" spellcheck="false" data-edit-key="store-name-sub-2">湯布院 抹茶ジェラテリア</p>
       </div>
+      <a class="store-guide-banner kinrin" href="kinrin.html">🍵 湯布院 金鱗茶屋案内ページ（メニュー・店舗情報）→</a>
       <div class="store-body">
         <p class="store-desc editable-text" contenteditable="true" spellcheck="false" data-edit-key="store-desc-2" data-multiline="true">
           大分県湯布院の金鱗湖エリアに佇む、こだわりの抹茶商品を中心においたジェラテリア。厳選した高級茶葉と湯布院牛乳を使用した、本格的な茶葉ジェラートをご提供しています。抹茶ラテ・ほうじ茶ラテも人気です。
@@ -3076,7 +3092,7 @@
           <strong>🪑 席数：</strong>4席（テイクアウト対応）<br>
           <strong>💳 お支払い：</strong>現金・電子決済・カード・QR決済<br>
           <strong>🍵 人気：</strong>抹茶ラテ／ほうじ茶ラテ／抹茶アフォガート<br>
-          <strong>📄 詳しく：</strong><a href="kinrin.html">湯布院店のご案内ページ →</a><br>
+          <strong>📄 詳しく：</strong><a href="kinrin.html">湯布院 金鱗茶屋案内ページ →</a><br>
           <strong>✉ お問い合わせ：</strong><a href="mailto:sweetsfarm910@gmail.com">sweetsfarm910@gmail.com</a>（お電話は承っておりません）
         </div>
         <div class="store-links">
@@ -3584,21 +3600,21 @@
         <div class="drink-icon img-drop-zone" data-key="drink-sangria"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍷</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="drink-name-sangria">サングリア</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="drink-price-sangria">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="drink-price-sangria">¥600</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="drink-sangriasoda"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍹</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="drink-name-sangriasoda">サングリアソーダ</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="drink-price-sangriasoda">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="drink-price-sangriasoda">¥600</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="drink-lemonchuhai"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍋</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="drink-name-lemonchuhai">おいしいレモン酎ハイ 濃い目</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="drink-price-lemonchuhai">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="drink-price-lemonchuhai">¥500</span></div>
         </div>
       </div>
     </div>
@@ -3614,35 +3630,35 @@
         <div class="drink-icon img-drop-zone" data-key="food-pasta-bolognese"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍝</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-pasta-bolognese">豊後牛ボロネーゼ</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-pasta-bolognese">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-pasta-bolognese">¥900</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-pasta-carbonara"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍝</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-pasta-carbonara">高原卵のカルボナーラ</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-pasta-carbonara">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-pasta-carbonara">¥900</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-pasta-peperoncino"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍝</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-pasta-peperoncino">彩り野菜のペペロンチーノ</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-pasta-peperoncino">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-pasta-peperoncino">¥900</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-pasta-arrabbiata"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍝</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-pasta-arrabbiata">トマトとナスのアラビアータ</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-pasta-arrabbiata">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-pasta-arrabbiata">¥900</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-pasta-duck"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍝</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-pasta-duck">鴨肉と葱の和風ペペロンチーノ</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-pasta-duck">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-pasta-duck">¥900</span></div>
         </div>
       </div>
       </div>
@@ -3654,28 +3670,28 @@
         <div class="drink-icon img-drop-zone" data-key="food-rice-chickenrice"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍚</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-rice-chickenrice">バター香るチーズのチキンライス</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-rice-chickenrice">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-rice-chickenrice">¥1,000</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-rice-drycurry"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍚</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-rice-drycurry">15種類のスパイスドライカレー</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-rice-drycurry">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-rice-drycurry">¥1,000</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-rice-curridoria"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍚</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-rice-curridoria">温野菜とチーズのカレードリア</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-rice-curridoria">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-rice-curridoria">¥1,200</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-rice-meatdoria"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍚</span></div>
         <div class="drink-info">
-          <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-rice-meatdoria">牛肉とトマトのミートドリア</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-rice-meatdoria">¥ ---</span></div>
+          <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-rice-meatdoria">豊後牛とトマトのミートドリア</div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-rice-meatdoria">¥1,200</span></div>
         </div>
       </div>
       </div>
@@ -3687,14 +3703,14 @@
         <div class="drink-icon img-drop-zone" data-key="food-tacos-italiantaco"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🌮</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-tacos-italiantaco">焼きベーコンとチーズのイタリアンタコス</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-tacos-italiantaco">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-tacos-italiantaco">¥800</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-tacos-chickentaco"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🌮</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-tacos-chickentaco">炙りチキンとチーズの野菜タコス</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-tacos-chickentaco">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-tacos-chickentaco">¥800</span></div>
         </div>
       </div>
       </div>
@@ -3706,14 +3722,14 @@
         <div class="drink-icon img-drop-zone" data-key="food-sandwich-blt"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🥪</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-sandwich-blt">BLT ベーコンとレタスとトマトサンド</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-sandwich-blt">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-sandwich-blt">¥700</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-sandwich-clt"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🥪</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-sandwich-clt">CLT チキンとレタスとトマトサンド</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-sandwich-clt">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-sandwich-clt">¥700</span></div>
         </div>
       </div>
       </div>
@@ -3725,21 +3741,21 @@
         <div class="drink-icon img-drop-zone" data-key="food-toast-honey"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍞</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-toast-honey">ハニートースト</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-toast-honey">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-toast-honey">¥650</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-toast-honeycheese"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍞</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-toast-honeycheese">ハニーチーズトースト</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-toast-honeycheese">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-toast-honeycheese">¥650</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-toast-basilcheese"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🍞</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-toast-basilcheese">バジルチーズトースト</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-toast-basilcheese">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-toast-basilcheese">¥650</span></div>
         </div>
       </div>
       </div>
@@ -3751,21 +3767,21 @@
         <div class="drink-icon img-drop-zone" data-key="food-salad-cheesetomato"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🥗</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-salad-cheesetomato">焼きチーズとトマトのたっぷりサラダ</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-salad-cheesetomato">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-salad-cheesetomato">¥600</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-salad-bacon"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🥗</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-salad-bacon">炙りベーコンの野菜サラダ</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-salad-bacon">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-salad-bacon">¥800</span></div>
         </div>
       </div>
       <div class="drink-card">
         <div class="drink-icon img-drop-zone" data-key="food-salad-chicken"><input type="file" accept="image/*" onchange="handleFileInput(event, this.closest('.img-drop-zone'))"><div class="drop-hint"><span class="drop-hint-icon">📷</span></div><button class="remove-img-btn" onclick="removeImage(event, this.closest('.img-drop-zone'))">✕</button><span class="drink-icon-emoji">🥗</span></div>
         <div class="drink-info">
           <div class="drink-name editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-name-salad-chicken">旨味チキンの野菜サラダ</div>
-          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-salad-chicken">¥ ---</span></div>
+          <div class="drink-meta"><span class="drink-price editable-text" contenteditable="true" spellcheck="false" data-edit-key="food-price-salad-chicken">¥800</span></div>
         </div>
       </div>
       </div>
@@ -4270,7 +4286,7 @@
           <li><a href="#about">こだわり</a></li>
           <li><a href="#news">お知らせ</a></li>
           <li><a href="#contact">お問い合わせ</a></li>
-          <li><a href="charlotte.html">久住店（シャーロット）</a></li>
+          <li><a href="charlotte.html">くじゅう高原シャーロット案内ページ</a></li>
           <li><a href="kinrin.html">湯布院店（金鱗茶屋）</a></li>
           <li><a href="#story">私たちのこだわり</a></li>
           <li><a href="#company">運営会社</a></li>
